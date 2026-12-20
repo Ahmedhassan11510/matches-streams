@@ -1,0 +1,61 @@
+{
+  "channels": {
+    "ch_bein1": [
+      {
+        "name": "beIN 1 — سيرفر 1",
+        "quality": "1080p",
+        "type": "hls",
+        "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "beIN 1 — احتياطي",
+        "quality": "HD",
+        "type": "hls",
+        "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+      }
+    ],
+    "ch_bein2": [
+      {
+        "name": "beIN 2 — سيرفر 1",
+        "quality": "HD",
+        "type": "hls",
+        "url": "https://dmitwlvvll.cdn.mgmlcdn.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8"
+      }
+    ],
+    "ch_seriea": [
+      {
+        "name": "سيرفر الدوري الإيطالي",
+        "quality": "HD",
+        "type": "hls",
+        "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8"
+      }
+    ]
+  },
+  "matches": [
+    {
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "channel": "ch_bein1"
+    },
+    {
+      "home": "Atalanta",
+      "away": "Napoli",
+      "channel": "ch_seriea"
+    },
+    {
+      "home": "USM Alger",
+      "away": "Sfaxien",
+      "channel": "ch_bein2"
+    },
+    {
+      "home": "Al Ahly",
+      "away": "Raja",
+      "channel": "ch_bein2"
+    },
+    {
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "channel": "ch_bein1"
+    }
+  ]
+}
