@@ -1,61 +1,33 @@
 {
+  "channelLabels": {
+    "ch_bein1": "beIN Sports 1 HD",
+    "ch_bein2": "beIN Sports 2 HD",
+    "ch_ontime1": "ON Time Sports 1"
+  },
   "channels": {
     "ch_bein1": [
-      {
-        "name": "beIN 1 — سيرفر 1",
-        "quality": "1080p",
-        "type": "hls",
-        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8"
-      },
-      {
-        "name": "beIN 1 — احتياطي",
-        "quality": "HD",
-        "type": "hls",
-        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8"
-      }
-    ],
-    "ch_bein2": [
-      {
-        "name": "beIN 2 — سيرفر 1",
-        "quality": "HD",
-        "type": "hls",
-        "url": "https://dmitwlvvll.cdn.mgmlcdn.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8"
-      }
-    ],
-    "ch_seriea": [
-      {
-        "name": "سيرفر الدوري الإيطالي",
-        "quality": "HD",
-        "type": "hls",
-        "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8"
-      }
+      { "name": "سيرفر 1", "quality": "1080p", "type": "hls", "url": "https://..." }
     ]
   },
   "matches": [
     {
-      "home": "Deportivo",
-      "away": "Real Madrid",
+      "matchId": 704567,
+      "home": "Liverpool",
+      "away": "Arsenal",
+      "broadcasters": ["beIN Sports 1 HD", "beIN Sports 4K"],
+      "commentator": "عصام الشوالي",
       "channel": "ch_bein1"
+    },
+    {
+      "home": "Al Ahly",
+      "away": "Zamalek",
+      "broadcasters": ["ON Time Sports 1", "أبوظبي الرياضية 1"],
+      "commentator": "أيمن الكاشف"
     },
     {
       "home": "Atalanta",
       "away": "Napoli",
-      "channel": "ch_seriea"
-    },
-    {
-      "home": "USM Alger",
-      "away": "Sfaxien",
       "channel": "ch_bein2"
-    },
-    {
-      "home": "Al Ahly",
-      "away": "Raja",
-      "channel": "ch_bein2"
-    },
-    {
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "channel": "ch_bein1"
     }
   ]
 }
