@@ -1,33 +1,65 @@
 {
-  "channelLabels": {
-    "ch_bein1": "beIN Sports 1 HD",
-    "ch_bein2": "beIN Sports 2 HD",
-    "ch_ontime1": "ON Time Sports 1"
-  },
-  "channels": {
-    "ch_bein1": [
-      { "name": "سيرفر 1", "quality": "1080p", "type": "hls", "url": "https://..." }
-    ]
-  },
-  "matches": [
+  "channels": [
     {
-      "matchId": 704567,
-      "home": "Liverpool",
-      "away": "Arsenal",
-      "broadcasters": ["beIN Sports 1 HD", "beIN Sports 4K"],
-      "commentator": "عصام الشوالي",
-      "channel": "ch_bein1"
+      "id": "bein-1",
+      "displayName": "beIN Sports 1 HD",
+      "aliases": [
+        "beIN Sports 1",
+        "beIN Sports 1 HD",
+        "beIN Sports HD 1",
+        "بي إن سبورت 1",
+        "بي ان سبورت 1",
+        "بي إن سبورتس 1"
+      ],
+      "servers": [
+        { "name": "سيرفر 1", "quality": "1080p", "type": "hls", "url": "https://..." },
+        { "name": "سيرفر 2 (احتياطي)", "quality": "HD", "type": "iframe", "url": "https://..." }
+      ]
     },
     {
-      "home": "Al Ahly",
-      "away": "Zamalek",
-      "broadcasters": ["ON Time Sports 1", "أبوظبي الرياضية 1"],
-      "commentator": "أيمن الكاشف"
+      "id": "bein-2",
+      "displayName": "beIN Sports 2 HD",
+      "aliases": [
+        "beIN Sports 2",
+        "beIN Sports 2 HD",
+        "beIN Sports HD 2",
+        "بي إن سبورت 2",
+        "بي ان سبورت 2"
+      ],
+      "servers": [
+        { "name": "سيرفر 1", "quality": "1080p", "type": "hls", "url": "https://..." }
+      ]
     },
     {
-      "home": "Atalanta",
-      "away": "Napoli",
-      "channel": "ch_bein2"
+      "id": "ontime-1",
+      "displayName": "ON Time Sports 1",
+      "aliases": [
+        "ON Time Sports 1",
+        "OnTime Sports 1",
+        "أون تايم سبورت 1",
+        "أون تايم سبورتس 1"
+      ],
+      "servers": [
+        { "name": "سيرفر مباشر", "quality": "HD", "type": "hls", "url": "https://..." }
+      ]
+    },
+    {
+      "id": "dubai-1",
+      "displayName": "دبي الرياضية 1",
+      "aliases": [
+        "Dubai Sports 1",
+        "Dubai Sports HD",
+        "دبي الرياضية 1",
+        "دبي الرياضية"
+      ],
+      "servers": [
+        {
+          "name": "دبي الرياضية HD",
+          "quality": "HD",
+          "type": "hls",
+          "url": "https://dmitwlvvll.cdn.mgmlcdn.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8"
+        }
+      ]
     }
   ]
 }
