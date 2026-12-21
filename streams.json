@@ -13,7 +13,7 @@
       ],
       "servers": [
         { "name": "سيرفر 1", "quality": "1080p", "type": "hls", "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8" },
-        { "name": "سيرفر 2 (احتياطي)", "quality": "HD", "type": "iframe", "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8" }
+        { "name": "سيرفر 2 (احتياطي)", "quality": "HD", "type": "iframe", "url": "https://live12.ir/sp/hls.html?link=https://cp11.adabmedia.com/hls2/bein1.m3u8" }
       ]
     },
     {
